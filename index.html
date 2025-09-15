@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Milestones in Computer History</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- GSAP for animations -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+</head>
+<body class="bg-gray-100 text-gray-800 font-sans flex flex-col min-h-screen">
+
+  <!-- HEADER -->
+  <header class="bg-gradient-to-r from-blue-700 to-blue-900 text-white text-center py-8 shadow-lg sticky top-0 z-50">
+    <h1 class="text-4xl font-extrabold tracking-wide">Milestones in Computer History</h1>
+    <p class="text-lg mt-2 opacity-90">Tracing the key innovations that shaped modern computing</p>
+  </header>
+
+  <!-- MAIN -->
+  <main class="flex-1 max-w-6xl mx-auto p-6">
+    <!-- Buttons List -->
+    <h2 class="text-2xl font-bold text-center mb-6 text-blue-800">Select a Milestone</h2>
+    <div class="grid gap-4 md:grid-cols-2 lg:grid-cols-3 mb-10">
+      <button class="milestone-btn" data-target="eniac">ENIAC (1945)</button>
+      <button class="milestone-btn" data-target="transistors">Transistors (1947)</button>
+      <button class="milestone-btn" data-target="ic">Integrated Circuits (1958)</button>
+      <button class="milestone-btn" data-target="microprocessors">Microprocessors (1971)</button>
+      <button class="milestone-btn" data-target="gui">Graphical User Interface (1984)</button>
+      <button class="milestone-btn" data-target="www">World Wide Web (1991)</button>
+    </div>
+
+    <!-- Display Panel -->
+    <div id="display-panel" class="bg-white rounded-xl shadow-lg p-6 hidden">
+      <h2 id="milestone-title" class="text-3xl font-bold text-blue-700 mb-2"></h2>
+      <p id="milestone-description" class="mt-2 text-gray-600"></p>
+      <h3 class="mt-4 font-semibold text-lg">Performance Impact:</h3>
+      <p id="milestone-impact" class="text-gray-700"></p>
+    </div>
+  </main>
+
+    <!-- FOOTER -->
+  <footer class="bg-blue-900 text-gray-200 py-10 mt-12">
+    <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-8 px-6 text-center md:text-left">
+      
+      <!-- About -->
+      <div>
+        <h3 class="text-xl font-bold mb-3 text-white">About</h3>
+        <p class="text-sm leading-relaxed">
+          This website showcases the major milestones in computer history,
+          highlighting the most important innovations that transformed the digital world.
+          It was created as part of an academic project to demonstrate web design and 
+          interactive presentation skills.
+        </p>
+      </div>
+
+      <!-- Developer -->
+      <div>
+        <h3 class="text-xl font-bold mb-3 text-white">Developer</h3>
+        <p class="text-sm">Lenard Barraquio</p>
+        <p class="text-sm">BSCPE 4B</p>
+        <p class="text-sm mt-2">© 2025 Computer History Showcase</p>
+      </div>
+
+      <!-- References -->
+      <div>
+        <h3 class="text-xl font-bold mb-3 text-white">References</h3>
+        <ul class="space-y-2 text-sm">
+          <li><a href="https://www.computerhistory.org/" target="_blank" class="hover:underline">Computer History Museum</a></li>
+          <li><a href="https://en.wikipedia.org/wiki/History_of_computing" target="_blank" class="hover:underline">Wikipedia - History of Computing</a></li>
+          <li><a href="https://www.intel.com/content/www/us/en/history/museum-story-of-intel-4004.html" target="_blank" class="hover:underline">Intel - Microprocessor History</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="mt-6 border-t border-gray-700 pt-4 text-center text-gray-300 text-sm font-medium">
+      Computer Architecture and Organization - Interactive Timeline in Computer History
+    </div>
+  </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
